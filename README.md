@@ -60,6 +60,30 @@
 
 <p align="center"><sub>左图是电脑版 ATELIER 创作面板，右图是 iPhone 兼容版的竖屏模拟实拍。</sub></p>
 
+## 九种预设实拍
+
+在同一雪夜和镜头下切换九组配色。点任意照片可以查看大图。粉蓝雪夜是创作版初始风格。
+
+<table>
+<tr>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/01-pink-blue.jpg"><img src="./screenshots/nine-color/presets/01-pink-blue.jpg" width="100%" alt="粉蓝雪夜预设在雪夜中的实际效果"></a><br><strong>粉蓝雪夜</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/02-black-red.jpg"><img src="./screenshots/nine-color/presets/02-black-red.jpg" width="100%" alt="绯红黑夜预设在雪夜中的实际效果"></a><br><strong>绯红黑夜</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/03-silver.jpg"><img src="./screenshots/nine-color/presets/03-silver.jpg" width="100%" alt="银霜月色预设在雪夜中的实际效果"></a><br><strong>银霜月色</strong></td>
+</tr>
+<tr>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/04-black.jpg"><img src="./screenshots/nine-color/presets/04-black.jpg" width="100%" alt="午夜墨黑预设在雪夜中的实际效果"></a><br><strong>午夜墨黑</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/05-red-gold.jpg"><img src="./screenshots/nine-color/presets/05-red-gold.jpg" width="100%" alt="红金烛光预设在雪夜中的实际效果"></a><br><strong>红金烛光</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/06-aurora.jpg"><img src="./screenshots/nine-color/presets/06-aurora.jpg" width="100%" alt="极光青紫预设在雪夜中的实际效果"></a><br><strong>极光青紫</strong></td>
+</tr>
+<tr>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/07-berry-rose.jpg"><img src="./screenshots/nine-color/presets/07-berry-rose.jpg" width="100%" alt="莓紫暮色预设在雪夜中的实际效果"></a><br><strong>莓紫暮色</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/08-evergreen.jpg"><img src="./screenshots/nine-color/presets/08-evergreen.jpg" width="100%" alt="松林暖金预设在雪夜中的实际效果"></a><br><strong>松林暖金</strong></td>
+  <td width="33%" align="center"><a href="./screenshots/nine-color/presets/09-amber-ice.jpg"><img src="./screenshots/nine-color/presets/09-amber-ice.jpg" width="100%" alt="琥珀冰蓝预设在雪夜中的实际效果"></a><br><strong>琥珀冰蓝</strong></td>
+</tr>
+</table>
+
+进入 ATELIER 的「雪景效果」可切换预设。想继续微调时，分别移动两种颜色的滑杆，再调整饱和度和飞散光亮度。
+
 ## 创作、二创与发送
 
 1. **进入工作室。** 用浏览器打开创作 HTML 并拆信。电脑上把鼠标移到顶边，点 **ATELIER**。第一次编辑可点「使用教学」。
