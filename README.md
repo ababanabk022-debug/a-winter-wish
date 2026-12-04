@@ -1,67 +1,95 @@
-# 雪夜来信 · A Winter Wish
+<h1 align="center">雪夜来信</h1>
 
-在雪夜里拆开信封，听着音乐把圣诞树上的照片散成一片光。照片会轮流飞到镜头前，雪橇还会送来一封冬日来信。用创作版可以换成自己的照片和祝福，把整个雪景装进一个 HTML 文件送给朋友。
+<p align="center"><em>A Winter Wish</em></p>
+
+<p align="center">拆开信封，在雪夜里转动圣诞树。点亮飞散的照片，让雪橇送来一封写给朋友的信。</p>
+
+<p align="center">
+  <a href="#下载最新版">下载创作版</a>　·　
+  <a href="#第一次打开">从拆信开始</a>　·　
+  <a href="#这版更新了什么">查看最新版功能</a>　·　
+  <a href="#经典版与历史版本">找回经典绿树</a>
+</p>
+
+<p align="center"><img src="./screenshots/nine-color/snowy-night.jpg" width="100%" alt="九色教学版默认的粉蓝雪夜，亮着星星的圣诞树上挂有彩球和祝福卡"></p>
+
+<p align="center"><sub>九色教学版默认的粉蓝雪夜。打开创作版，可以把照片、相框祝福、配色、信纸和音乐换成自己的。</sub></p>
 
 ## 下载最新版
 
-推荐用电脑创作。安卓手机用同一份「电脑与安卓创作版」。iPhone 使用独立的兼容版。
+**推荐用电脑创作。** 安卓和电脑用同一份创作 HTML。iPhone 有单独的兼容版，两款都能导出包含动效和素材的离线 HTML。
 
-| 版本 | 风格和功能 | 演示版 | 创作版 | 源码 |
-| --- | --- | --- | --- | --- |
-| **电脑与安卓** | 九组配色，默认粉蓝雪夜，独立替换两段音乐，按需教学 | [演示 HTML](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Demo.html) | [创作 HTML](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Creator.html) | [源码 ZIP](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Source.zip) |
-| **iPhone 兼容版** | 同样支持九组配色和教学，收件人可从成品进入自己的创作面板 | [演示 HTML](./versions/iphone/A_Winter_Wish_iPhone_Demo.html) | [创作 HTML](./versions/iphone/A_Winter_Wish_iPhone_Creator.html) | [源码 ZIP](./versions/iphone/A_Winter_Wish_iPhone_Source.zip) |
+| 版本 | 自己创作 | 体验示例 | 维护源码 |
+| --- | --- | --- | --- |
+| **电脑与安卓 · 九色教学版** | [下载创作 HTML](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Creator.html) | [下载演示 HTML](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Demo.html) | [源码 ZIP](./versions/powder-blue/A_Winter_Wish_Desktop_Android_Source.zip) |
+| **iPhone · 九色教学兼容版** | [下载创作 HTML](./versions/iphone/A_Winter_Wish_iPhone_Creator.html) | [下载演示 HTML](./versions/iphone/A_Winter_Wish_iPhone_Demo.html) | [源码 ZIP](./versions/iphone/A_Winter_Wish_iPhone_Source.zip) |
 
-在 GitHub 文件页点右上角的 **下载原始文件（Download raw file）**，再在设备上用浏览器打开下载的完整 `.html`。两个版本都可以离线使用。
+打开 GitHub 文件页后，点工具栏的 **下载原始文件（Download raw file）**。保留 `.html`，下载到设备后用浏览器打开。演示版内置 20 张冬日祝福卡和一封信，适合先体验收件人看到的效果。
 
-- **电脑**在资源管理器或访达找到文件，用 Chrome 或 Edge 打开。也可以在浏览器按 `Ctrl+O`，Mac 用 `⌘O`，再选择 HTML。
-- **安卓**先将 HTML 保存到「下载」或「文件管理」，再选「打开方式」并选可运行本地 HTML 的浏览器。
-- **iPhone**先将 iPhone 版 HTML 保存到「文件」。可从 App Store 安装夸克，在「文件」长按 HTML，找到「打开方式」后尝试选择夸克。入口和本地交互支持取决于系统和 App 版本。遇到静态预览时，可以转到电脑浏览器继续。
-- **送给朋友**把导出的 HTML 当作文件发送。收到后先保存，再用浏览器开启雪景、音乐和互动。系统分享面板列出的应用由设备决定。
+## 第一次打开
 
-### 历史版本
+1. **拆开信封。** 点中间的火漆印章。信封散开时，音乐随这次点击开始。
+2. **左右转动圣诞树。** 电脑上按住鼠标左键拖动，手机上用手指横滑。树旋转，挂在枝条上的照片会轻轻甩起再摆回。电脑上可用鼠标滚轮缩放。
+3. **点树散开回忆。** 点树本身或底部的「散开回忆」，光点和相框会飞散。可以直接点相框，也可以点「随机抓一张」。在相册中看到的是原本的照片样子。
+4. **让雪橇送信。** 点底部「雪橇来信」或画面右上角的木牌。雪盖住信纸后，用鼠标或手指擦开，也可以点「直接读信」。需要阅读长正文时点「读完整来信」。
 
-- **经典版** [演示 HTML](./A_Winter_Wish_Letter_Song_Lite_Demo.html) · [创作 HTML](./A_Winter_Wish_Letter_Song_Lite.html) · [源码 ZIP](./A_Winter_Wish_Final_Source.zip)
-- **上一版粉蓝调色** [演示 HTML](./versions/powder-blue/A_Winter_Wish_Letter_Song_Lite_Demo.html) · [创作 HTML](./versions/powder-blue/A_Winter_Wish_Letter_Song_Lite.html) · [源码 ZIP](./versions/powder-blue/A_Winter_Wish_Final_Source.zip)
+<p align="center"><img src="./screenshots/nine-color/scatter.jpg" width="48%" alt="粉蓝粒子散开后，祝福相框飞在雪夜中"> <img src="./screenshots/nine-color/letter.jpg" width="48%" alt="雪被擦开后，露出带松枝、暖灯和红球的原始圣诞信纸"></p>
 
-<p align="center"><img src="./screenshots/demo-desktop.jpg" width="48%" alt="经典版的绿树、金色灯串和红色挂球"> <img src="./screenshots/powder-blue/night.jpg" width="48%" alt="粉蓝调色版默认的深色雪夜、粉蓝树枝和点状光珠"></p>
+<p align="center"><sub>左图是飞散的光点与相框，右图是保留原斜角的圣诞信纸。</sub></p>
 
-### 粉蓝调色版的信纸和飞散效果
+电脑上把鼠标移到场景的顶边或底边，即可呼出工具栏。顶部的月亮可切换昼夜，音符负责静音或恢复，四角图标负责全屏。手机会在浏览器允许时保持当前方向进入全屏，否则场景会铺满当前浏览器窗口。
 
-擦开积雪时，完整的长方形照片保持原来的斜角和位置。文字写在照片中间的白色留空区。
+## 这版更新了什么
 
-<p align="center"><img src="./screenshots/powder-blue/letter.jpg" width="48%" alt="擦开积雪后露出的长方形圣诞照片和来信文字"> <img src="./screenshots/powder-blue/particles.jpg" width="48%" alt="散开后带柔和光晕的细小粉蓝光点和祝福卡"></p>
+| 功能 | 最新版怎么用 |
+| --- | --- |
+| **九种雪景风格** | 默认「粉蓝雪夜」，另有绯红黑夜、银霜月色、午夜墨黑、红金烛光、极光青紫、莓紫暮色、松林暖金、琥珀冰蓝。两个主色各自可换，饱和度可调到 200%，飞散光亮度有四档。 |
+| **按需开启八步教学** | 开启 ATELIER 后点「使用教学」。引导会逐步定位照片、相框文字、雪景效果、信件、信纸、音乐、导出及草稿。教学随时可退出。 |
+| **照片逐张定制** | 可上传最多 24 张 JPG、PNG 或 WebP。每张可分别改显示名称和相框文字，支持排序、替换、删除。挂树与飞散时的上传照片会略提亮，进入相册仍按照片原来的色调显示。 |
+| **手机上的照片和光点动效** | 横滑时树和挂饰会响应，照片随惯性轻甩。展开后，相框与光点会环绕飞散，照片轮流靠近镜头。雪橇按自己的节奏进场。 |
+| **原始圣诞信纸与自选背景** | 默认仍是松枝、暖灯和红色挂球围着留白纸面。擦雪前后信纸保持原来的斜角。也能上传自己的背景，或点「恢复默认信纸」。 |
+| **两段音乐独立上传** | 「雪景音乐」和「读信音乐」可以分别替换和恢复内置版。支持 MP3、M4A、WAV，每首最多 20 MB。内置录音的来源和许可可从场景顶部的 ⓘ 查看。 |
+| **草稿、下载与系统分享** | 浏览器允许时自动保存本机草稿，也可以下载、导入或清除草稿。导出时可下载 HTML。设备支持时可打开系统分享面板，目标应用取决于设备。 |
+| **iPhone 兼容版的再次创作** | iPhone 版导出的成品可点右上角 ATELIER（创作自己的来信）。收件人可从空白相册和默认信件新建，再导出自己的 HTML。兼容版也调整了本机草稿恢复与弹窗兼容。 |
+| **保留阅读入口** | 设备无法显示 3D 雪景时，可以阅读来信和查看随信照片。 |
 
-## 演示版 · 体验收件人看到的效果
+<p align="center">
+  <img src="./screenshots/nine-color/studio.jpg" width="70%" alt="电脑版最新版 ATELIER 创作面板与九组配色、双主色滑杆和教学入口">
+  <img src="./screenshots/nine-color/iphone.jpg" width="22%" alt="iPhone 兼容版的竖屏相框和粒子预览">
+</p>
 
-1. 打开下载的演示版，点击火漆信封进入雪景并开启音乐。
-2. 点树或点「散开回忆」，让内置的中文祝福卡轮流靠近镜头。横向拨动树时，挂在枝头的照片会扬起再摆回。电脑上可以滚轮缩放，鼠标移到画面上沿或下沿可以呼出工具栏。右上角的月亮图标可以切换白天、黄昏和夜晚。
-3. 想读信时，点「雪橇来信」，跟着雪橇飞行，再擦开雪层。也可以点「直接读信」。
+<p align="center"><sub>左图是电脑版 ATELIER 创作面板，右图是 iPhone 兼容版的竖屏模拟实拍。</sub></p>
 
-浏览器支持时，拆信会直接进入全屏。手机会优先保持当前屏幕方向，无法提前锁定方向时会铺满当前浏览器窗口。场景和创作面板右上角都有全屏入口，电脑上也可以按 `Esc` 退出全屏。
+## 创作、二创与发送
 
-<p align="center"><img src="./screenshots/demo-mobile.jpg" width="48%" alt="手机竖屏演示中靠近镜头的照片和漂浮灯光"> <img src="./screenshots/photo-blessing.jpg" width="48%" alt="手机相册里印着中文祝福的莓红卡片"></p>
+1. **进入工作室。** 用浏览器打开创作 HTML 并拆信。电脑上把鼠标移到顶边，点 **ATELIER**。第一次编辑可点「使用教学」。
+2. **换成自己的内容。** 上传照片，逐张填写显示名称与相框文字。选择树色和飞散光，填写信件标题、收信人、正文和落款。再决定是否替换背景和两段音乐。
+3. **预览和导出。** 点「从头预览」检查完整动效。满意后点「导出分享 HTML」，下载 `A_Winter_Wish_Gift.html`。照片、相框文字、色彩设置、信纸、信件和音频都会嵌入这一个文件。
+4. **离线验收再发给朋友。** 用浏览器重新打开刚下载的成品，确认动效和内容正确。将它作为文件发送。收件人保存原件后，就能用支持本地 HTML 的浏览器打开。
+5. **留住能继续修改的版本。** 点「下载草稿」，把草稿 JSON 与创作 HTML 一起保留。换设备时在创作版选「打开草稿」。iPhone 兼容版成品也可直接进入新的创作面板。
 
-## 创作版 · 做一份自己的来信
+## 手机上怎么打开
 
-1. 打开最新版创作 HTML 并拆开信封。电脑上把鼠标移到画面顶部，再点 **ATELIER**。手机上可直接点顶部的 **ATELIER**。想跟着操作时，点创作面板右上角的「使用教学」。
-2. 选择最多 **24 张** JPG、PNG 或 WebP 照片。可编辑每张照片的显示名称和相框文字，也可以移动顺序、替换或删除。信件区可调整标题、收信人、正文和落款。
-3. 「雪景效果」有九组风格，粉蓝雪夜为默认。三条滑杆分别选择两种主色及 0%–200% 的饱和度，两种主色都可分别选到黑色。「飞散光亮度」有柔和、默认、明亮和最亮四档。
-4. 在「信纸背景」可上传一张 JPG、PNG 或 WebP，或恢复默认圣诞照片。在「背景音乐」可分别替换「雪景音乐」和「读信音乐」，支持 MP3、M4A、WAV，每首最多 20 MB，也可分别恢复内置音乐。
-5. 点「导出分享 HTML」，选择下载 HTML 或使用系统分享。导出的 `A_Winter_Wish_Gift.html` 内嵌照片、相框文字、信件、颜色、信纸和音乐，可以离线重开。想继续二创，可以下载对应的创作版，或在 iPhone 兼容版收到的成品中点「创作自己的来信」新建作品。
+- **安卓用浏览器。** 保存原始 HTML 到「下载」或「文件管理」，在「打开方式」里选择支持运行本地 HTML 的浏览器。打开后先试点信封和滑动转树。
+- **iPhone 用兼容版。** 在「文件」里找到保存好的 HTML。可先从 App Store 安装夸克，长按 HTML 后从「打开方式」或分享菜单尝试在夸克中开启。可用入口取决于 iOS 和 App 版本。[夸克 App Store 页面](https://apps.apple.com/cn/app/id1160172628)
+- **微信、QQ 或抖音只有预览。** 把附件作为原始 `.html` 保存，再用设备支持的浏览器开。如果仍只有静态画面，可把原文件传给电脑，用 Chrome 或 Edge 打开。
 
-照片在本机浏览器中处理。用同一个浏览器打开同一路径的创作版，可以继续本机草稿。想换设备或保存备份，可以点「下载草稿」，再在 ATELIER 里点「打开草稿」。手机上如果进入聊天附件预览，先下载 HTML，再用浏览器打开。
+## 经典版与历史版本
 
-![ATELIER 工作室中的照片列表和信件编辑界面](./screenshots/creator-studio.jpg)
+<p align="center"><img src="./screenshots/demo-desktop.jpg" width="48%" alt="保留的经典版，绿色圣诞树和金色灯光"> <img src="./screenshots/powder-blue/night.jpg" width="48%" alt="上一代粉蓝调色版的夜景"></p>
 
-![粉蓝调色版创作面板的两条独立颜色滑杆、饱和度滑杆和飞散光亮度选项](./screenshots/powder-blue/controls.jpg)
+| 保留版本 | 创作版 | 演示版 | 源码 |
+| --- | --- | --- | --- |
+| **经典绿树版** | [创作 HTML](./A_Winter_Wish_Letter_Song_Lite.html) | [演示 HTML](./A_Winter_Wish_Letter_Song_Lite_Demo.html) | [源码 ZIP](./A_Winter_Wish_Final_Source.zip) |
+| **上一版粉蓝调色** | [创作 HTML](./versions/powder-blue/A_Winter_Wish_Letter_Song_Lite.html) | [演示 HTML](./versions/powder-blue/A_Winter_Wish_Letter_Song_Lite_Demo.html) | [源码 ZIP](./versions/powder-blue/A_Winter_Wish_Final_Source.zip) |
 
-## 源码
+## 构建与静态部署
 
-从版本表下载并解压对应的源码 ZIP，在源码目录中用 Node.js 22 或更新版本运行以下命令。
+可直接用版本表里的创作 HTML 作为静态入口。需要维护时，下载并解压相应源码 ZIP，在解压后的目录用 Node.js 22 或以上运行：
 
 ```bash
 node scripts/pack.mjs
 node scripts/verify.mjs
 ```
 
-成品位于 `offline/` 目录。
+生成的创作和演示 HTML 位于 `offline/`。上线时可分别设置「电脑与安卓」与「iPhone 兼容」入口，同时提供原始创作 HTML 下载。用户可以打开下载件离线创作，再导出自己的礼物文件。
